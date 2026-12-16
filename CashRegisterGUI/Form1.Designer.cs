@@ -83,10 +83,10 @@
             lstTetelek.Size = new Size(307, 124);
             lstTetelek.TabIndex = 3;
             // 
-            // textBox2
+            // txtboxFizetet
             // 
             txtboxFizetet.Location = new Point(157, 297);
-            txtboxFizetet.Name = "textBox2";
+            txtboxFizetet.Name = "txtboxFizetet";
             txtboxFizetet.Size = new Size(88, 23);
             txtboxFizetet.TabIndex = 4;
             // 
@@ -160,11 +160,11 @@
             btnExit.Text = "Kilépés";
             btnExit.UseVisualStyleBackColor = true;
             // 
-            // label6
+            // lblVegossz
             // 
             lblVegossz.AutoSize = true;
             lblVegossz.Location = new Point(224, 250);
-            lblVegossz.Name = "label6";
+            lblVegossz.Name = "lblVegossz";
             lblVegossz.Size = new Size(80, 15);
             lblVegossz.TabIndex = 9;
             lblVegossz.Text = "Összesen: 0 Ft";
